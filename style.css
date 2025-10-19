@@ -1,0 +1,160 @@
+body.To-Do{
+    top: 0;
+    background-color: #3a345b;
+    color: #f3c8dd;
+    border: #d183a9 double  ;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.header-container {
+    display: flex;
+    position: relative;
+}
+.main-gif{
+    height: 35px;
+    width: auto;
+}
+
+header {
+    position: relative;
+    z-index: 1;
+    font-size: 2rem;
+    color: rgb(152, 229, 245);
+    font-weight: bold;
+}
+#button1{
+    color: white;
+    background-color: #d183a9ad;
+    border-radius: 8px;
+    
+}
+#buttons_theme{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#light-mode{
+    background-color: #6d9fe181;
+    border-radius: 8px;
+    box-shadow: #32257a;
+    border: #d183a9 double;
+    color: aliceblue;
+}
+#cute-font{
+    background-color: #6d9fe181;
+    border-radius: 8px;
+    box-shadow: #32257a;
+    border: #d183a9 double;
+    color: aliceblue;
+}
+button:hover{
+    transform: scale(1.05);
+}
+
+#todo-list {
+  list-style-type: none; /* removes bullet points */
+  padding: 0;
+}
+
+#todo-list li {
+  background-color: #cbe1fab6;
+  color: #3a345b;
+  margin: 5px auto;
+  padding: 8px;
+  width: 60%;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#box-container {
+  display: flex;
+  align-items: center;   
+   
+  gap: 15px;             
+}
+
+#box {
+  width: 120px;
+  height: 120px;
+  background-color: lightblue;
+  color: #32257a;
+  text-align: center;
+  line-height: 120px;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-right: 10px;
+}
+
+#thisc {
+  display: inline-block;
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+.rem-add-btns{
+    display: flex;
+    align-items: center;   
+   justify-content: center;
+    gap: 15px;  
+}
+body.registration h2{
+  color: #92e51e;
+}
+body.registration {
+  background-image: url("images/reg_bg.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 15px;
+  border: #000000;
+  color: #1d0112;
+  font-family: 'Sans-serif';
+}
+
+body.registration form{
+  background-color: #d94eb664;
+  
+}
+#kitty {
+  position: fixed;
+  width: 120px;
+  bottom: 0px;
+  right: -10px;
+}
+
+#welcome{
+  position: relative;
+  text-align: center;
+}
+
+#signup-link {
+  margin-left: auto;            /* pushes it to the far right */
+  font-weight: bold;
+  text-decoration: none;
+  color: #89b35dff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background 0.2s ease;
+}
+
+
+#signup-link:hover {
+  background-color: #f0f0f0;
+}
+
+.completed {
+      text-decoration: line-through;
+      color: gray;
+}

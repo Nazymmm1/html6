@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>To-Do list</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body class="To-Do">
+
+        <div class="container mt-5 mb-3">
+            <div class="row">
+                        <div class="header-container">
+                            <img src="images/umbrella.gif" class="main-gif">
+                            <header id="header-text">To-Do list</header>
+                            <img src="images/umbrella.gif" class="main-gif">
+                            <a class="nav-link" href="registration.html" id="signup-link">Sign up</a>
+                        </div>
+                <p class="col-12 mt-4" id="message">
+                      Hi! This web page is designed to help you easily create and manage your own To-Do list, 
+                        so you can keep all your daily tasks organized, clear, and put together. Whether you’re 
+                         a student keeping track of assignments, a professional managing work goals, or just 
+                        someone who wants to stay productive, this tool will help you stay focused and efficient. 
+                        It’s completely free to use — feel free to explore its features, add as many tasks as you want, 
+                        and even leave your feedback to help us make it better. Enjoy planning your day and 
+                            staying in control of your time!
+                </p>
+                <button id="button1" class="btn mb-3 px-4 col-6 text-center">Thank you!</button>
+                <div class="col-12 text-center mt-4">
+                    <p id="Theme">So first lets personalize you to-do!</p>
+                    <div id="buttons_theme">
+                        <button class="btn col-3 m-2" id="light-mode">Light mode</button>
+                        <button class="btn col-3 m-2" id="cute-font">Cuter font💟</button>
+                    </div>
+                </div>
+                <div class="container mt-4">
+                    <h3 class="">My To-Do list(Demo)</h3>
+                    <ul id="todo-list" class="mb-3 mt-2">
+                        <li>Do homework</li>
+                        <li>Buy a chocolate bar</li>
+                    </ul>
+                    <div class="rem-add-btns">
+                        <button class="btn btn-success mt-2" id="add-item">Add item</button>
+                        <button class="btn btn-danger mt-2" id="remove-item">Remove item</button>
+                    </div>
+                </div>
+                <div class="container mt-4" id="box-container">
+                    <div class="col-6 col-md-12" id="box">
+                        Box
+                    </div>
+                    <p id="thisc"><- Cute antistress box if you had a bad day</p>
+                    </div>
+                </div>
+                <div class="container mt-4">
+                    <label class="m-2" for="live-input">Type something: </label>
+                    <input class="m-2" type="text" id="live-input" class="form-control w-50">
+                    <p id="display-text"></p>
+                </div>
+                <div class="container mt-4">
+                    <h3 class="text-center mb-5">My To-Do list</h3>
+                    <div class="d-flex mb-3">
+                        <input type="text" id="todo-item" class="me-5 form-control">
+                        <button id="add-task" class="btn btn-success">Add task</button>
+                    </div>
+                    <ul id="task-list" class="list-group"></ul>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
